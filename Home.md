@@ -1,1 +1,1 @@
-Welcome to the W15-SOLO wiki!
+Welcome to my DOPE - Doggy Cafe Project wiki!
