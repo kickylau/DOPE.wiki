@@ -1,1 +1,1 @@
-Welcome to my DOPE - Doggy Cafe Project wiki!
+Welcome to my DOPE - Puppy Cafe Project wiki!
