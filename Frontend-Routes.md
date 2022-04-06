@@ -2,10 +2,18 @@
 
 
 ## Nav Bar
+* `GET /`
 * `GET /login`
 * `GET /signup`
 * `POST /logout`
 * `GET /cafes`
+
+
+## `/`
+
+### Home page
+
+This page displays the main home page
 
 
 
@@ -43,6 +51,8 @@ This page displays NYC doggy cafes. Every login user or demo user can add a new 
 
 * `GET /cafes/:cafeId`
 * `GET /cafes/new`
+* `GET /cafes/:cafeId/comments`
+
 
 
 ## `/cafes/new`
