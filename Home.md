@@ -1,1 +1,3 @@
-Welcome to my DOPE - Puppy Cafe Project wiki!
+Welcome to my DOPE - Your NYC local Puppy Cafe guide!
+
+https://dope-kk.herokuapp.com/
