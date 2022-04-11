@@ -78,7 +78,7 @@ This page displays individual doggy cafe business with associated reviews. If th
 * `POST /reviews/cafes/:cafeId/`
 
 
-## `cafes/:cafeId/edit
+## `cafes/:cafeId/edit`
 
 ### Cafe edit page
 
